@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="flex h-screen">
+        <div class="flex w-full items-center justify-center px-6">
+            <!-- The Content -->
+            <div class="w-full max-w-sm">
+                <!-- Login Interface -->
+                <div class="mb-8 text-center">
+                    <span
+                        class="mx-auto grid size-12 place-content-center rounded-lg bg-indigo-100 text-lg font-bold text-indigo-600">
+                        CA
+                    </span>
+                    <h1 class="mt-4 text-2xl font-bold text-gray-900">Welcome</h1>
+                    <p class="mt-1 text-sm text-gray-500">Log in to manage your store</p>
+                </div>
+
+                <form action="#" id="loginForm"
+                    class="mx-auto max-w-md space-y-4 rounded-lg border border-gray-300 bg-gray-100 p-6 dark:border-gray-600 dark:bg-gray-800">
+
+                    <div>
+                        <label class="block text-sm font-medium text-gray-900 dark:text-white" for="username">
+                            Username
+                        </label>
+
+                        <input
+                            class="mt-1 w-full rounded-lg border border-gray-300 px-3 py-2 shadow-sm focus:border-indigo-500 focus:outline-none dark:border-gray-600 dark:bg-gray-900 dark:text-white"
+                            id="username" type="text" placeholder="Your username" />
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-gray-900 dark:text-white" for="password">
+                            Password
+                        </label>
+
+                        <input
+                            class="mt-1 w-full rounded-lg border border-gray-300 px-3 py-2 shadow-sm focus:border-indigo-500 focus:outline-none dark:border-gray-600 dark:bg-gray-900 dark:text-white"
+                            id="password" type="password" placeholder="Your password" />
+                    </div>
+
+                    <p id="errorMsg" class="hidden text-sm text-red-600"></p>
+
+                    <button
+                        class="block w-full rounded-lg border border-indigo-600 bg-indigo-600 px-12 py-3 text-sm font-medium text-white transition-colors hover:bg-transparent hover:text-indigo-600 dark:hover:bg-indigo-700 dark:hover:text-white"
+                        type="submit">
+                        Submit
+                    </button>
+                </form>
+                <!-- Login Interface -->
+            </div>
+            <!-- The Content -->
+        </div>
+    </div>
+</body>
+<script src="main.js"></script>
+</html>

@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adam's Dashboard</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script>
+    document.documentElement.classList.remove('dark');
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <div class="flex h-screen flex-col">
+    <!-- Header Announcement -->
+    <div
+      class="flex items-center justify-between border-b border-gray-200 bg-gray-100 px-4 py-2 text-gray-900 dark:border-gray-700 dark:bg-gray-800 dark:text-white">
+      <span> </span>
+      <p class="text-center font-medium">
+        Welcome to the Adam Olshop website.
+        <a href="#" class="inline-block underline"> Chat Me! </a>
+      </p>
+      <button type="button" aria-label="Dismiss"
+        class="rounded border border-gray-300 bg-white p-1.5 shadow-sm transition-colors hover:bg-gray-50 dark:border-gray-600 dark:bg-gray-900 dark:hover:bg-gray-800">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+          class="bi bi-question-circle-fill" viewBox="0 0 16 16">
+          <path
+            d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M5.496 6.033h.825c.138 0 .248-.113.266-.25.09-.656.54-1.134 1.342-1.134.686 0 1.314.343 1.314 1.168 0 .635-.374.927-.965 1.371-.673.489-1.206 1.06-1.168 1.987l.003.217a.25.25 0 0 0 .25.246h.811a.25.25 0 0 0 .25-.25v-.105c0-.718.273-.927 1.01-1.486.609-.463 1.244-.977 1.244-2.056 0-1.511-1.276-2.241-2.673-2.241-1.267 0-2.655.59-2.75 2.286a.237.237 0 0 0 .241.247m2.325 6.443c.61 0 1.029-.394 1.029-.927 0-.552-.42-.94-1.029-.94-.584 0-1.009.388-1.009.94 0 .533.425.927 1.01.927z" />
+        </svg>
+      </button>
+    </div>
+    <!-- Header Announcement -->
+
+    <div class="flex flex-1 gap-12 overflow-hidden">
+      <!-- Side Menu -->
+      <div
+        class="flex h-full w-16 flex-col justify-between border-e border-gray-100 bg-gray dark:border-gray-800 dark:bg-gray-900">
+        <div>
+          <div class="inline-flex size-16 items-center justify-center">
+            <img src="assets/20240326_224531.png" alt="">
+          </div>
+
+          <ul class="space-y-1 border-t border-gray-100 px-2 pt-4 dark:border-gray-800">
+            <li>
+              <a href="dashboard.html"
+                class="group relative grid place-content-center rounded-lg bg-gray-100 px-4 py-2 text-gray-900 dark:bg-gray-800 dark:text-white"
+                aria-label="General">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="size-5" fill="none"
+                  viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+
+                <span
+                  class="invisible absolute left-full top-1/2 z-50 ms-4 -translate-y-1/2 rounded-sm bg-gray-200 px-2 py-1.5 text-xs font-medium text-gray-700 group-hover:visible dark:bg-gray-700 dark:text-gray-200">
+                  General
+                </span>
+              </a>
+            </li>
+
+            <li>
+              <a href="products.html"
+                class="group relative grid place-content-center rounded-lg px-4 py-2 text-gray-700 transition-colors hover:bg-gray-100 hover:text-gray-900 dark:text-gray-200 dark:hover:bg-gray-800 dark:hover:text-white"
+                aria-label="Teams">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-shop"
+                  viewBox="0 0 16 16">
+                  <path
+                    d="M2.97 1.35A1 1 0 0 1 3.73 1h8.54a1 1 0 0 1 .76.35l2.609 3.044A1.5 1.5 0 0 1 16 5.37v.255a2.375 2.375 0 0 1-4.25 1.458A2.37 2.37 0 0 1 9.875 8 2.37 2.37 0 0 1 8 7.083 2.37 2.37 0 0 1 6.125 8a2.37 2.37 0 0 1-1.875-.917A2.375 2.375 0 0 1 0 5.625V5.37a1.5 1.5 0 0 1 .361-.976zm1.78 4.275a1.375 1.375 0 0 0 2.75 0 .5.5 0 0 1 1 0 1.375 1.375 0 0 0 2.75 0 .5.5 0 0 1 1 0 1.375 1.375 0 1 0 2.75 0V5.37a.5.5 0 0 0-.12-.325L12.27 2H3.73L1.12 5.045A.5.5 0 0 0 1 5.37v.255a1.375 1.375 0 0 0 2.75 0 .5.5 0 0 1 1 0M1.5 8.5A.5.5 0 0 1 2 9v6h1v-5a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v5h6V9a.5.5 0 0 1 1 0v6h.5a.5.5 0 0 1 0 1H.5a.5.5 0 0 1 0-1H1V9a.5.5 0 0 1 .5-.5M4 15h3v-5H4zm5-5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1zm3 0h-2v3h2z" />
+                </svg>
+
+                <span
+                  class="invisible absolute inset-s-full top-1/2 ms-4 -translate-y-1/2 rounded-sm bg-gray-200 px-2 py-1.5 text-xs font-medium text-gray-700 group-hover:visible dark:bg-gray-700 dark:text-gray-200">
+                  Products
+                </span>
+              </a>
+            </li>
+
+            <li>
+              <a href="orders.html"
+                class="group relative grid place-content-center rounded-lg px-4 py-2 text-gray-700 transition-colors hover:bg-gray-100 hover:text-gray-900 dark:text-gray-200 dark:hover:bg-gray-800 dark:hover:text-white"
+                aria-label="Billing">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-cart-plus-fill" viewBox="0 0 16 16">
+                  <path
+                    d="M.5 1a.5.5 0 0 0 0 1h1.11l.401 1.607 1.498 7.985A.5.5 0 0 0 4 12h1a2 2 0 1 0 0 4 2 2 0 0 0 0-4h7a2 2 0 1 0 0 4 2 2 0 0 0 0-4h1a.5.5 0 0 0 .491-.408l1.5-8A.5.5 0 0 0 14.5 3H2.89l-.405-1.621A.5.5 0 0 0 2 1zM6 14a1 1 0 1 1-2 0 1 1 0 0 1 2 0m7 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0M9 5.5V7h1.5a.5.5 0 0 1 0 1H9v1.5a.5.5 0 0 1-1 0V8H6.5a.5.5 0 0 1 0-1H8V5.5a.5.5 0 0 1 1 0" />
+                </svg>
+
+                <span
+                  class="invisible absolute inset-s-full top-1/2 ms-4 -translate-y-1/2 rounded-sm bg-gray-200 px-2 py-1.5 text-xs font-medium text-gray-700 group-hover:visible dark:bg-gray-700 dark:text-gray-200">
+                  Orders
+                </span>
+              </a>
+            </li>
+
+            <li>
+              <a href="customers.html"
+                class="group relative grid place-content-center rounded-lg px-4 py-2 text-gray-700 transition-colors hover:bg-gray-100 hover:text-gray-900 dark:text-gray-200 dark:hover:bg-gray-800 dark:hover:text-white"
+                aria-label="Invoices">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-people"
+                  viewBox="0 0 16 16">
+                  <path
+                    d="M15 14s1 0 1-1-1-4-5-4-5 3-5 4 1 1 1 1zm-7.978-1L7 12.996c.001-.264.167-1.03.76-1.72C8.312 10.629 9.282 10 11 10c1.717 0 2.687.63 3.24 1.276.593.69.758 1.457.76 1.72l-.008.002-.014.002zM11 7a2 2 0 1 0 0-4 2 2 0 0 0 0 4m3-2a3 3 0 1 1-6 0 3 3 0 0 1 6 0M6.936 9.28a6 6 0 0 0-1.23-.247A7 7 0 0 0 5 9c-4 0-5 3-5 4q0 1 1 1h4.216A2.24 2.24 0 0 1 5 13c0-1.01.377-2.042 1.09-2.904.243-.294.526-.569.846-.816M4.92 10A5.5 5.5 0 0 0 4 13H1c0-.26.164-1.03.76-1.724.545-.636 1.492-1.256 3.16-1.275ZM1.5 5.5a3 3 0 1 1 6 0 3 3 0 0 1-6 0m3-2a2 2 0 1 0 0 4 2 2 0 0 0 0-4" />
+                </svg>
+
+                <span
+                  class="invisible absolute inset-s-full top-1/2 ms-4 -translate-y-1/2 rounded-sm bg-gray-200 px-2 py-1.5 text-xs font-medium text-gray-700 group-hover:visible dark:bg-gray-700 dark:text-gray-200">
+                  Customers
+                </span>
+              </a>
+            </li>
+
+            <li>
+              <a href="account.html"
+                class="group relative grid place-content-center rounded-lg px-4 py-2 text-gray-700 transition-colors hover:bg-gray-100 hover:text-gray-900 dark:text-gray-200 dark:hover:bg-gray-800 dark:hover:text-white"
+                aria-label="Account">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="size-5" fill="none"
+                  viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                </svg>
+
+                <span
+                  class="invisible absolute inset-s-full top-1/2 ms-4 -translate-y-1/2 rounded-sm bg-gray-200 px-2 py-1.5 text-xs font-medium text-gray-700 group-hover:visible dark:bg-gray-700 dark:text-gray-200">
+                  Account
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div
+          class="sticky inset-x-0 bottom-0 border-t border-gray-100 bg-white p-2 dark:border-gray-800 dark:bg-gray-900">
+          <a href="login-logout.html"
+            class="group relative grid place-content-center rounded-lg px-4 py-2 text-gray-700 transition-colors hover:bg-gray-100 hover:text-gray-900 dark:text-gray-200 dark:hover:bg-gray-800 dark:hover:text-white"
+            aria-label="Logout">
+            <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="size-5" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1" />
+            </svg>
+
+            <span
+              class="invisible absolute inset-s-full top-1/2 ms-4 -translate-y-1/2 rounded-sm bg-gray-200 px-2 py-1.5 text-xs font-medium text-gray-700 group-hover:visible dark:bg-gray-700 dark:text-gray-200">
+              Logout
+            </span>
+          </a>
+        </div>
+      </div>
+      <!-- Side Menu -->
+
+      <!-- The Content -->
+
+      <!-- div induk -->
+      <div class="mt-4 flex flex-1 flex-col gap-6 overflow-y-auto">
+      <!-- div induk -->
+
+        <!-- Product Collection -->
+        <section>
+          <div class="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8">
+            <header>
+              <h2 class="text-xl font-bold text-gray-900 sm:text-3xl">Product Collection</h2>
+
+              <p class="mt-4 max-w-md text-gray-500">
+                Here are the products currently available for purchase. Happy shopping!
+              </p>
+            </header>
+
+            <div class="mt-8 sm:flex sm:items-center sm:justify-between">
+              <div class="block sm:hidden">
+                <button
+                  class="flex cursor-pointer items-center gap-2 border-b border-gray-400 pb-1 text-gray-900 transition hover:border-gray-600">
+                  <span class="text-sm font-medium"> Filters & Sorting </span>
+
+                  <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                    stroke-width="1.5" stroke="currentColor" class="size-4 rtl:rotate-180">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
+                  </svg>
+                </button>
+              </div>
+
+              <div class="hidden sm:flex sm:gap-4">
+                <div class="relative">
+                  <details class="group [&_summary::-webkit-details-marker]:hidden">
+                    <summary
+                      class="flex cursor-pointer items-center gap-2 border-b border-gray-400 pb-1 text-gray-900 transition hover:border-gray-600">
+                      <span class="text-sm font-medium"> Availability </span>
+
+                      <span class="transition group-open:-rotate-180">
+                        <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                          stroke-width="1.5" stroke="currentColor" class="size-4">
+                          <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+                        </svg>
+                      </span>
+                    </summary>
+
+                    <div class="z-50 group-open:absolute group-open:top-auto group-open:mt-2 ltr:group-open:start-0">
+                      <div class="w-96 rounded-sm border border-gray-200 bg-white">
+                        <header class="flex items-center justify-between p-4">
+                          <span class="text-sm text-gray-700"> 0 Selected </span>
+
+                          <button type="button" class="text-sm text-gray-900 underline underline-offset-4">
+                            Reset
+                          </button>
+                        </header>
+
+                        <ul class="space-y-1 border-t border-gray-200 p-4">
+                          <li>
+                            <label for="FilterInStock" class="inline-flex items-center gap-2">
+                              <input type="checkbox" id="FilterInStock"
+                                class="size-5 rounded-sm border-gray-300 shadow-sm" />
+
+                              <span class="text-sm font-medium text-gray-700"> In Stock (5+) </span>
+                            </label>
+                          </li>
+
+                          <li>
+                            <label for="FilterPreOrder" class="inline-flex items-center gap-2">
+                              <input type="checkbox" id="FilterPreOrder"
+                                class="size-5 rounded-sm border-gray-300 shadow-sm" />
+
+                              <span class="text-sm font-medium text-gray-700"> Pre Order (3+) </span>
+                            </label>
+                          </li>
+
+                          <li>
+                            <label for="FilterOutOfStock" class="inline-flex items-center gap-2">
+                              <input type="checkbox" id="FilterOutOfStock"
+                                class="size-5 rounded-sm border-gray-300 shadow-sm" />
+
+                              <span class="text-sm font-medium text-gray-700">
+                                Out of Stock (10+)
+                              </span>
+                            </label>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </details>
+                </div>
+
+                <div class="relative">
+                  <details class="group [&_summary::-webkit-details-marker]:hidden">
+                    <summary
+                      class="flex cursor-pointer items-center gap-2 border-b border-gray-400 pb-1 text-gray-900 transition hover:border-gray-600">
+                      <span class="text-sm font-medium"> Price </span>
+
+                      <span class="transition group-open:-rotate-180">
+                        <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                          stroke-width="1.5" stroke="currentColor" class="size-4">
+                          <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+                        </svg>
+                      </span>
+                    </summary>
+
+                    <div class="z-50 group-open:absolute group-open:top-auto group-open:mt-2 ltr:group-open:start-0">
+                      <div class="w-96 rounded-sm border border-gray-200 bg-white">
+                        <header class="flex items-center justify-between p-4">
+                          <span class="text-sm text-gray-700"> The highest price is $600 </span>
+
+                          <button type="button" class="text-sm text-gray-900 underline underline-offset-4">
+                            Reset
+                          </button>
+                        </header>
+
+                        <div class="border-t border-gray-200 p-4">
+                          <div class="flex justify-between gap-4">
+                            <label for="FilterPriceFrom" class="flex items-center gap-2">
+                              <span class="text-sm text-gray-600">$</span>
+
+                              <input type="number" id="FilterPriceFrom" placeholder="From"
+                                class="w-full rounded-md border-gray-200 shadow-xs sm:text-sm" />
+                            </label>
+
+                            <label for="FilterPriceTo" class="flex items-center gap-2">
+                              <span class="text-sm text-gray-600">$</span>
+
+                              <input type="number" id="FilterPriceTo" placeholder="To"
+                                class="w-full rounded-md border-gray-200 shadow-xs sm:text-sm" />
+                            </label>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </details>
+                </div>
+              </div>
+
+              <div class="hidden sm:block">
+                <label for="SortBy" class="sr-only">SortBy</label>
+
+                <select id="SortBy" class="h-10 rounded-sm border-gray-300 text-sm">
+                  <option>Sort By</option>
+                  <option value="Title, DESC">Title, DESC</option>
+                  <option value="Title, ASC">Title, ASC</option>
+                  <option value="Price, DESC">Price, DESC</option>
+                  <option value="Price, ASC">Price, ASC</option>
+                </select>
+              </div>
+            </div>
+
+            <ul class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              <li>
+                <a href="#" class="group block overflow-hidden">
+                  <img
+                    src="assets/Screenshot 2025-07-24 200954.png"
+                    alt=""
+                    class="h-87.5 w-full object-cover transition duration-500 group-hover:scale-105 sm:h-112.5" />
+
+                  <div class="relative bg-white pt-3">
+                    <h3 class="text-xs text-gray-700 group-hover:underline group-hover:underline-offset-4">
+                      Puma Jacket
+                    </h3>
+
+                    <p class="mt-2">
+                      <span class="sr-only"> Regular Price </span>
+
+                      <span class="tracking-wider text-gray-900"> £6,26 GBP </span>
+                    </p>
+                  </div>
+                </a>
+              </li>
+
+              <li>
+                <a href="#" class="group block overflow-hidden">
+                  <img
+                    src="assets/Screenshot 2025-07-26 193838 - Copy.png"
+                    alt=""
+                    class="h-87.5 w-full object-cover transition duration-500 group-hover:scale-105 sm:h-112.5" />
+
+                  <div class="relative bg-white pt-3">
+                    <h3 class="text-xs text-gray-700 group-hover:underline group-hover:underline-offset-4">
+                      Forever Young Feltics Jacket
+                    </h3>
+
+                    <p class="mt-2">
+                      <span class="sr-only"> Regular Price </span>
+
+                      <span class="tracking-wider text-gray-900"> £6,26 GBP </span>
+                    </p>
+                  </div>
+                </a>
+              </li>
+
+              <li>
+                <a href="#" class="group block overflow-hidden">
+                  <img
+                    src="assets/Screenshot 2025-07-26 193915.png"
+                    alt=""
+                    class="h-87.5 w-full object-cover transition duration-500 group-hover:scale-105 sm:h-112.5" />
+
+                  <div class="relative bg-white pt-3">
+                    <h3 class="text-xs text-gray-700 group-hover:underline group-hover:underline-offset-4">
+                      Reebok Hoodie
+                    </h3>
+
+                    <p class="mt-2">
+                      <span class="sr-only"> Regular Price </span>
+
+                      <span class="tracking-wider text-gray-900"> £6,26 GBP </span>
+                    </p>
+                  </div>
+                </a>
+              </li>
+
+              <li>
+                <a href="#" class="group block overflow-hidden">
+                  <img
+                    src="assets/Screenshot 2025-07-26 193936.png"
+                    alt=""
+                    class="h-87.5 w-full object-cover transition duration-500 group-hover:scale-105 sm:h-112.5" />
+
+                  <div class="relative bg-white pt-3">
+                    <h3 class="text-xs text-gray-700 group-hover:underline group-hover:underline-offset-4">
+                      Pancoat T-shirt
+                    </h3>
+
+                    <p class="mt-2">
+                      <span class="sr-only"> Regular Price </span>
+
+                      <span class="tracking-wider text-gray-900"> £6,26 GBP </span>
+                    </p>
+                  </div>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <!-- Product Collection -->
+      </div>
+
+      <!-- The Content -->
+
+    </div>
+  </div>
+</body>
+</html>
